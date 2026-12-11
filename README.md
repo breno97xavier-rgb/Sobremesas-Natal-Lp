@@ -1,11 +1,11 @@
-<div align="center">
+# Sobremesas de Natal para Vender
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+O código da página está em `public/index.html` e `public/estilo.css`. As imagens e fontes estão em `public/img/`.
 
-  <h1>Built with AI Studio</h2>
+## Prévia no Google AI Studio
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Importe a branch `main` pelo menu **Import from GitHub** do modo Build. A prévia usa `npm run dev` para servir a pasta `public/` na porta 3000, ou na porta indicada pelo ambiente em `PORT`. O servidor não usa dependências npm.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Publicação na Vercel
 
-</div>
+O `vercel.json` aponta para `public/` e dispensa instalação e build.
