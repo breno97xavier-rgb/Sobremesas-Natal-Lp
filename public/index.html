@@ -4,6 +4,9 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sobremesas de Natal para Vender | Coleção à Mesa</title>
 <meta name="description" content="Monte um cardápio de sobremesas de Natal com 50 receitas, fichas de custo por lote e um checklist de encomendas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="estilo.css">
 <!-- Meta Pixel Code -->
 <script>
@@ -35,17 +38,23 @@ src="https://www.facebook.com/tr?id=986672964238197&amp;ev=PageView&amp;noscript
     <span class="purchase-text" id="purchase-text"><strong id="buyer-name">Mariana Oliveira</strong> acaba de comprar <em>Sobremesas de Natal para Vender</em></span>
   </div>
 </div>
+<aside class="offer-urgency" id="aviso-oferta" aria-label="Aviso de preço promocional">
+  <div class="wrap">
+    <span><strong>Atenção:</strong> este preço promocional está disponível somente até o final do dia de hoje (<span id="offer-today"></span>).</span>
+    <span class="offer-countdown" id="offer-countdown">Termina em 00:00:00</span>
+  </div>
+</aside>
 <header class="sales-header"><a href="#" class="brand">Coleção <i>à Mesa</i></a><nav aria-label="Navegação"><a href="#receitas">Ver receitas</a><a href="#duvidas">Dúvidas</a></nav></header>
 <main>
 <section class="sales-hero"><div class="wrap">
   <p class="eyebrow">Sobremesas de Natal para Vender</p>
-  <h1>Monte seu cardápio de Natal e comece a <em>vender por encomenda</em></h1>
+  <h1>50 Receitas de sobremesas para vender, <em>começando do zero</em> e podendo lucrar mais de <em>R$ 4.000</em> neste Natal</h1>
   <p class="sales-lead">Escolha o que vender entre 50 receitas, aprenda o passo a passo e calcule quanto cobrar por lote com as fichas de custo.</p>
-  <a class="button" href="#receitas">Ver o material por dentro</a>
+  <a class="button" href="#amostra">Ver o material por dentro</a>
 </div></section>
 <section class="gallery sales-gallery" id="receitas" aria-labelledby="galeria-titulo"><div class="wrap">
   <p class="eyebrow">Do pavê aos chocotones recheados</p>
-  <h2 id="galeria-titulo">Veja as sobremesas que você vai aprender a fazer</h2>
+  <h2 id="galeria-titulo">Veja as sobremesas que você vai começar a vender</h2>
   <p class="sales-intro">Travessas para a ceia, tortas, doces no pote e opções para presentear. Escolha receitas que caibam na sua rotina e no seu orçamento.</p>
   <div class="photo-viewport"><div class="photo-track">
 <div class="photo-set">
@@ -101,7 +110,7 @@ src="https://www.facebook.com/tr?id=986672964238197&amp;ev=PageView&amp;noscript
 <li><strong>Organize suas encomendas.</strong> Confira como embalar, conservar e transportar as sobremesas e planeje as retiradas com o checklist.</li>
 </ul>
   <div class="recipe-pages" id="amostra" aria-labelledby="previa-titulo">
-  <h3 id="previa-titulo">Folheie quatro receitas do material</h3>
+  <h3 id="previa-titulo">Veja o material por dentro</h3>
   <p>Veja o passo a passo e as fichas de custo. Toque em uma página para ampliar.</p>
   <div class="recipe-pages-window">
     <div class="recipe-pages-track"><div class="recipe-pages-set"><a href="img/previa-receita-09.webp" target="_blank" rel="noopener" aria-label="Ampliar a receita de Pavê tradicional de chocolate"><img src="img/previa-receita-09.webp" width="849" height="1200" alt="Página da receita de Pavê tradicional de chocolate" decoding="async"></a><a href="img/previa-receita-20.webp" target="_blank" rel="noopener" aria-label="Ampliar a receita de Cheesecake de frutas vermelhas"><img src="img/previa-receita-20.webp" width="849" height="1200" alt="Página da receita de Cheesecake de frutas vermelhas" decoding="async"></a><a href="img/previa-receita-32.webp" target="_blank" rel="noopener" aria-label="Ampliar a receita de Chocotone de pistache"><img src="img/previa-receita-32.webp" width="849" height="1200" alt="Página da receita de Chocotone de pistache" decoding="async"></a><a href="img/previa-receita-50.webp" target="_blank" rel="noopener" aria-label="Ampliar a receita de Brownies decorados"><img src="img/previa-receita-50.webp" width="849" height="1200" alt="Página da receita de Brownies decorados" decoding="async"></a></div><div class="recipe-pages-set" aria-hidden="true"><a href="img/previa-receita-09.webp" target="_blank" rel="noopener" aria-label="Ampliar a receita de Pavê tradicional de chocolate" tabindex="-1"><img src="img/previa-receita-09.webp" width="849" height="1200" alt="" decoding="async"></a><a href="img/previa-receita-20.webp" target="_blank" rel="noopener" aria-label="Ampliar a receita de Cheesecake de frutas vermelhas" tabindex="-1"><img src="img/previa-receita-20.webp" width="849" height="1200" alt="" decoding="async"></a><a href="img/previa-receita-32.webp" target="_blank" rel="noopener" aria-label="Ampliar a receita de Chocotone de pistache" tabindex="-1"><img src="img/previa-receita-32.webp" width="849" height="1200" alt="" decoding="async"></a><a href="img/previa-receita-50.webp" target="_blank" rel="noopener" aria-label="Ampliar a receita de Brownies decorados" tabindex="-1"><img src="img/previa-receita-50.webp" width="849" height="1200" alt="" decoding="async"></a></div></div>
@@ -113,16 +122,17 @@ src="https://www.facebook.com/tr?id=986672964238197&amp;ev=PageView&amp;noscript
 </div>
 </div></section>
 <section class="sales-guarantee" id="garantia"><div class="wrap">
-
+  <div class="guarantee-seal" aria-hidden="true">
+    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M32 4l6.5 4.2 7.7-.8 3.6 6.8 7.2 2.9-.2 7.7 4.9 6-3.7 6.8 1.5 7.6-6.5 4.2-2.2 7.4-7.7.4-5.6 5.4-7.2-2.9-7.2 2.9-5.6-5.4-7.7-.4-2.2-7.4-6.5-4.2 1.5-7.6-3.7-6.8 4.9-6-.2-7.7 7.2-2.9 3.6-6.8 7.7.8L32 4z" fill="#1d4ed8" stroke="#e7ba72" stroke-width="2.5"/>
+      <circle cx="32" cy="32" r="20" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <path d="M22.5 32.5l6.5 6.5 13-13.5" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <p class="guarantee-risk">Risco Zero</p>
   <h2>Garantia de 7 dias</h2>
   <p>Recebeu o material e decidiu devolver? Você pode solicitar o reembolso em até 7 dias após o recebimento. Use o canal de suporte indicado na confirmação da compra.</p>
 </div></section>
-<aside class="offer-urgency" id="aviso-oferta" aria-label="Aviso de preço promocional">
-  <div class="wrap">
-    <span><strong>Atenção:</strong> este preço promocional está disponível somente até o final do dia de hoje (<span id="offer-today"></span>).</span>
-    <span class="offer-countdown" id="offer-countdown">Termina em 00:00:00</span>
-  </div>
-</aside>
 <section id="oferta" class="offer"><div class="wrap offer-content">
   <img class="offer-cover" src="img/capa.png" width="923" height="1305" alt="Capa do material" loading="lazy">
   <div class="sales-deal"><p class="eyebrow">Material digital em PDF</p><h2>Sobremesas de Natal para Vender</h2>
@@ -139,6 +149,11 @@ src="https://www.facebook.com/tr?id=986672964238197&amp;ev=PageView&amp;noscript
 <details><summary>O pagamento é único?</summary><p>Sim. Você paga uma vez e pode consultar o PDF sempre que precisar.</p></details>
 <details><summary>Como funciona a garantia?</summary><p>Você pode solicitar o reembolso em até 7 dias após receber o material, seguindo as instruções de suporte da compra.</p></details>
 </section>
+<section class="closing-cta" aria-labelledby="fechamento-titulo"><div class="wrap">
+  <h2 id="fechamento-titulo">O Natal está chegando e as famílias já estão procurando com quem encomendar doces para sua Ceia.</h2>
+  <p>Enquanto você fica em dúvida se começa a ganhar dinheiro agora ou depois, várias outras pessoas já estão comprando e iniciando os preparos, e outras já estão vendendo. Não perca mais tempo, e adquira hoje mesmo o material para ainda nesta semana estar lucrando seu dinheiro merecido.</p>
+  <a class="button" href="https://pay.cakto.com.br/34s5jhn_1435433">Quero o meu material completo</a>
+</div></section>
 </main>
 <footer class="wrap"><span>Coleção à Mesa</span></footer>
 <script>
@@ -267,8 +282,15 @@ src="https://www.facebook.com/tr?id=986672964238197&amp;ev=PageView&amp;noscript
   purchaseTickerEl.addEventListener("click", hidePurchaseNotification);
   setTimeout(showPurchaseNotification, 1200);
 
+  const offerUrgencyEl = document.getElementById("aviso-oferta");
   const offerTodayEl = document.getElementById("offer-today");
   const offerCountdownEl = document.getElementById("offer-countdown");
+
+  function syncUrgencyHeight() {
+    if (offerUrgencyEl) {
+      document.documentElement.style.setProperty("--urgency-height", `${offerUrgencyEl.offsetHeight}px`);
+    }
+  }
 
   function updateOfferUrgency() {
     const now = new Date();
@@ -282,9 +304,11 @@ src="https://www.facebook.com/tr?id=986672964238197&amp;ev=PageView&amp;noscript
 
     offerTodayEl.textContent = `${day}/${month}`;
     offerCountdownEl.textContent = `Termina em ${hours}:${minutes}:${seconds}`;
+    syncUrgencyHeight();
   }
 
   updateOfferUrgency();
+  window.addEventListener("resize", syncUrgencyHeight, { passive: true });
   setInterval(updateOfferUrgency, 1000);
 </script>
 </body>
